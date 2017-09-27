@@ -8,7 +8,7 @@ Fura generates data in `json` format.
 
 ## day:
 `"date": "1458567567"` - Date of the day in **unix time**.  
-`"commiters": [commiter]` - Arrat of **commiters**.  
+`"commiters": [commiter]` - Array of **commiters**.  
 
 
 ## commiter: 
