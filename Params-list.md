@@ -1,7 +1,5 @@
 `-logfile`  - Specify the file where logs will be saved. By default show log to concole. 
 
-`-debug` - Turn on the dubug mode with more inforamtion about the scan process. 
-
 `-repo` or `-r` - Specify the repository location By default tries to scan the repo where binary file is located. 
 
 `-output` or `-o` Specify the name of output json file. By default it uses repository name. 
