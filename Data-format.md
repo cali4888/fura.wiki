@@ -16,7 +16,7 @@ Fura generates data in `json` format.
 `"name": "Example Name "`  -  Authors name **(string)**.  
 `"added_lines": 232` - Total number of added lines in this day **(int)**.  
 `"removed_lines": 20` - Total number of removed lines in this day **(int)**.  
-`"commits_num": 8` - Total number of commits in this day**(int)**.  
+`"commits_num": 8` - Total number of commits in this day **(int)**.  
 `"commits": [commit]`  - Array of **commits**.  
    
 
