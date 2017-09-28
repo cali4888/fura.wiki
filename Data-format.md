@@ -21,7 +21,7 @@ Fura generates data in `json` format.
    
 
 ## commit:
-`"hash": "1a6a29a4a1a402d4b2c5a24d25d7b6d03b8br40e"` - Commit hash**(string)**.  
+`"hash": "1a6a29a4a1a402d4b2c5a24d25d7b6d03b8br40e"` - Commit hash **(string)**.  
 `"message": "project creation`  - Commit message **(string)**.  
 `"date": 1458567567` - Commit time in **unix time**.  
 `"added_lines": 217` - Total number of lines added in this commit **(int)**.  
